@@ -1,0 +1,2 @@
+# castle-defense-3d-opengl
+An interactive 3D Castle Defense archery game built in Python with PyOpenGL and GLUT, featuring procedural 3D fortress architecture, projectile gravity physics, swept collision detection, first-person/third-person cameras, and autonomous AI archer turrets (God Mode).
