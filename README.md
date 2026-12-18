@@ -4,7 +4,7 @@ An interactive **3D Computer Graphics & Archery Defense Game** built from scratc
 
 ---
 
-### ✨ Key Feature
+### ✨ Key Features
 
 * **Procedural 3D Castle & Environment:**
   * Constructs a multi-part 3D medieval fortress (`draw_castle`) complete with corner towers, battlements/merlons, curtain walls, a fortified gatehouse, and a central keep using OpenGL geometric primitives (`glutSolidCube`, `gluCylinder`, `glutSolidSphere`).
